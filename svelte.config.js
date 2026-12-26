@@ -32,6 +32,9 @@ export default {
     // running-vs-deployed check the About screen reads)
     version: { name: appVersion(), pollInterval: 300000 },
     // the worker is registered by hand in +layout.svelte so dev never gets a stale one
-    serviceWorker: { register: false },
+    serviceWorker: {
+      register: false,
+      files: file => file !== 'og.png' && !/\.DS_Store/.test(file),
+    },
   },
 }
