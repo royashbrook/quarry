@@ -190,6 +190,7 @@
 </dialog>
 
 <style>
+  #game-files { min-height: 44px; padding: .5rem 1rem; font: inherit; }
   /* the version stamp: the house standard's slot, painted from tokens */
   .version-stamp { margin: .6rem 0 0; color: var(--ink-dim); font-size: .75rem; text-align: center; }
 </style>
