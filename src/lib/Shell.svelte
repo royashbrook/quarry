@@ -171,6 +171,7 @@
 <dialog id="about-dialog" bind:this={aboutEl} aria-labelledby="about-title" onclose={() => (aboutOpen = false)}>
   <form method="dialog"><button class="close" aria-label="Close">×</button></form>
   <h2 id="about-title">ABOUT QUARRY</h2>
+  <button type="button" id="game-files" onclick={() => location.replace('/transfer.html')}>Save / load files</button>
   <p class="about-body">mine rocks, fill your pack, sell them, upgrade your gear, and dig
   deeper. a whole quarry to work through, one swing at a time.</p>
   <p class="about-ethos">no ads, no lives, no timers, nothing to buy, no accounts, no
@@ -189,6 +190,7 @@
 </dialog>
 
 <style>
+  #game-files { min-height: 44px; padding: .5rem 1rem; font: inherit; }
   /* the version stamp: the house standard's slot, painted from tokens */
   .version-stamp { margin: .6rem 0 0; color: var(--ink-dim); font-size: .75rem; text-align: center; }
 </style>
